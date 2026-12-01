@@ -3,7 +3,7 @@ numpy>=1.24.0
 pandas>=2.0.0
 scikit-learn==1.7.2
 xgboost>=2.0.0
-lightgbm>=4.0.0
+lightgbm==4.6.0  # pinned: the saved models load under 4.7.0 but return different probabilities
 catboost>=1.2.0
 imbalanced-learn>=0.11.0
 
